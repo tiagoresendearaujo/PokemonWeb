@@ -1,0 +1,99 @@
+body{
+    overflow-x: hidden;
+    width: 100vw;
+    height: 100vh;
+    background-color: #9ab5eb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Lexend';
+}
+
+#lista{
+    justify-content: space-around;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.conteudo{
+    background-color: white;
+    width: 70vw;
+    border-radius: 30px;
+    padding: 40px;
+    box-shadow: -10px 10px 0px #355AA6;
+    margin-bottom: 50px;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+article{
+    zoom: 70%;
+    margin: 10px;
+    background-color: rgb(233, 229, 229);
+    width: 300px;
+    height: 330px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    gap: 3px;
+    text-align: center;
+}
+
+p{
+    margin: 0;
+}
+
+.imgpkm{
+    margin: 0;
+    width: 200px;
+    height: 200px;
+}
+
+.nome{
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.tipos{
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+}
+
+.tipo{
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+h1{
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: 'Pokemon Solid';
+    font-size: 10vh;
+    font-weight: 100;
+    color: #FFCC00;
+    -webkit-text-stroke: 20px #355AA6;
+    paint-order: stroke fill;
+}
+
+header{
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+
+@media(max-width: 680px){
+
+    .conteudo{
+        width: 60%;
+        box-shadow: none;
+        border-radius: none;
+        margin-top: 20px;
+    }
+    
+}
